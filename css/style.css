@@ -502,7 +502,7 @@ main {
   background: var(--bg-subtle);
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
-  margin: 60px 0;
+  margin: 60px 0 140px;
 }
 
 .features_strip {
@@ -535,7 +535,7 @@ main {
   background: var(--bg-subtle);
   padding: 80px 0 40px;
   border-top: 1px solid var(--border);
-  margin-top: auto;
+  margin-top: 120px;
 }
 
 .footer_grid {

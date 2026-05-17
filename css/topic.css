@@ -227,7 +227,7 @@
 
 /* Compiler Section */
 .compiler_section {
-  padding: 100px 0;
+  padding: 100px 0 140px;
   background: var(--bg-subtle);
   border-top: 1px solid var(--border);
 }

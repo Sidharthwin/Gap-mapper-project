@@ -107,7 +107,7 @@
 
 .scroll_sentinel {
   text-align: center;
-  padding: 60px 0;
+  padding: 60px 0 140px;
   color: var(--text-muted);
 }
 
