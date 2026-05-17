@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowledge Gap Mapper | DSA Roadmap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/roadmap.css">
+  <link rel="stylesheet" href="css/style.css"> <!-- Load style.css for shared footer/nav styles -->
+</head>
+<body>
+  <div class="navbar_wrapper">
+    <nav class="navbar container">
+      <a href="index.html" class="brand_mark">Knowledge Gap Mapper</a>
+
+      <button id="menuToggle" class="menu_toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span class="menu_line"></span>
+        <span class="menu_line"></span>
+        <span class="menu_line"></span>
+      </button>
+
+      <div id="navLinks" class="nav_links">
+        <a href="index.html" class="nav_link">Home</a>
+        <a href="roadmap.html" class="nav_link">Roadmaps</a>
+        <a href="questions.html" class="nav_link">Practice</a>
+        <a href="#" class="nav_link">Subjects</a>
+        <button class="nav_cta">Dashboard</button>
+      </div>
+    </nav>
+  </div>
+
+  <header class="hero container">
+    <div class="left">
+      <h2>
+        Map Your <br>
+        Knowledge. <br>
+        Master What <br>
+        Matters.
+      </h2>
+
+      <p>
+        Identify weak topics, bridge knowledge gaps,
+        and follow a personalized learning path for DSA.
+      </p>
+
+      <div class="search-box">
+        <input type="text" id="roadmapSearch" placeholder="Search DSA topics..." aria-label="Search DSA topics">
+        <button>Explore</button>
+      </div>
+    </div>
+
+    <aside class="right">
+      <div class="console">
+        <h3 class="console-title">KNOWLEDGE CONSOLE</h3>
+        <p><span class="prefix">&gt;</span> Welcome to Knowledge Gap Mapper</p>
+        <p><span class="prefix">&gt;</span> Start your DSA journey</p>
+        <p><span class="prefix">&gt;</span> Track your learning visually</p>
+      </div>
+    </aside>
+  </header>
+
+  <main class="main-content container">
+    <div class="section-head">
+      <h2>DSA Topic Cards</h2>
+      <p>Pick one status per topic. Your selected status stays highlighted as a separate segment.</p>
+    </div>
+
+    <div class="topics-container">
+      <div class="topic-card"><a href="topic.html" class="topic-link"><h3>Arrays</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Strings</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Linked List</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Stack</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Queue</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Trees</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Graphs</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Recursion</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Binary Search</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>DP</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Sorting</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+      <div class="topic-card"><a href="#" class="topic-link"><h3>Brute Force</h3></a><div class="status-rail"><button data-status="known">Known</button><button data-status="revision">Need Revision</button><button data-status="unknown">Unknown</button></div><p class="status-pill">No status selected</p></div>
+    </div>  </main>
+
+  <footer class="main_footer">
+    <div class="container">
+      <div class="footer_grid">
+        <div class="footer_brand_col">
+          <h2>Knowledge Gap Mapper</h2>
+          <p class="footer_desc">
+            Empowering students to master complex subjects through diagnostic mapping and intentional revision paths.
+          </p>
+        </div>
+        <div class="footer_col">
+          <h4>Platform</h4>
+          <ul class="footer_links">
+            <li><a href="roadmap.html">Roadmaps</a></li>
+            <li><a href="#">Subjects</a></li>
+            <li><a href="#">Approach</a></li>
+            <li><a href="#">Workspace</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Resources</h4>
+          <ul class="footer_links">
+            <li><a href="#">Study Guides</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Company</h4>
+          <ul class="footer_links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bottom">
+        <p>&copy; 2026 Knowledge Gap Mapper. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/roadmap.js"></script>
+</body>
+</html>

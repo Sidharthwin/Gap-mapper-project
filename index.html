@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowledge Gap Mapper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="navbar_wrapper">
+    <header class="navbar container">
+      <a href="#" class="brand_mark">Knowledge Gap Mapper</a>
+
+      <button id="menuToggle" class="menu_toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span class="menu_line"></span>
+        <span class="menu_line"></span>
+        <span class="menu_line"></span>
+      </button>
+
+      <nav id="navLinks" class="nav_links" aria-label="Primary">
+        <a href="#" class="nav_link">Home</a>
+        <a href="roadmap.html" class="nav_link">Roadmaps</a>
+        <a href="questions.html" class="nav_link">Practice</a>
+        <a href="#subjects" class="nav_link">Subjects</a>
+        <button class="nav_cta">Open Workspace</button>
+      </nav>
+    </header>
+  </div>
+
+  <main>
+    <section class="hero_section container">
+      <div class="hero_content">
+        <p class="hero_kicker">Premium Academic Intelligence</p>
+        <h1 class="hero_title">Study deeply.<br>Map what is missing.</h1>
+        <p class="hero_subtitle">
+          A refined platform for focused learners to diagnose knowledge gaps,
+          structure revision with rigor, and build durable understanding.
+        </p>
+
+        <form class="hero_search" role="search" aria-label="Search subject areas">
+          <label for="heroSearch" class="sr_only">Search subjects</label>
+          <input id="heroSearch" type="text" placeholder="Search subjects, modules, or concepts..." class="search_input">
+          <button type="button" class="search_btn">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="featured_console_section">
+      <div class="container">
+        <aside class="console_card" aria-label="Interactive Knowledge Console">
+          <div class="console_header">
+            <p class="console_label">Knowledge Console</p>
+            <div class="console_dots" aria-hidden="true">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </div>
+
+          <div id="consoleOutput" class="console_output" aria-live="polite">
+            <p><span class="prefix">system</span> Session initialized.</p>
+            <p><span class="prefix">hint</span> Type <code>help</code> to see available commands.</p>
+          </div>
+
+          <form id="consoleForm" class="console_input_row" autocomplete="off">
+            <label for="cliInput" class="sr_only">Console command</label>
+            <span class="console_prompt">kgm@journal:~$</span>
+            <input type="text" id="cliInput" class="console_input" placeholder="Enter command...">
+          </form>
+
+          <div class="console_suggestions" aria-label="Suggested commands">
+            <button type="button" class="command_chip" data-command="help">help</button>
+            <button type="button" class="command_chip" data-command="generate roadmap">generate roadmap</button>
+            <button type="button" class="command_chip" data-command="weak trees">weak trees</button>
+            <button type="button" class="command_chip" data-command="analyze">analyze</button>
+            <button type="button" class="command_chip" data-command="generate path">generate path</button>
+            <button type="button" class="command_chip" data-command="clear">clear</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="subjects" class="subjects_section container">
+      <div class="section_heading">
+        <p class="section_kicker">Subject Libraries</p>
+        <h2 class="section_title">Select a discipline and compose your mastery map.</h2>
+      </div>
+
+      <div class="subject_grid">
+        <article class="subject_card">
+          <p class="subject_tag">Core Computing</p>
+          <h3 class="subject_title">Data Structures &amp; Algorithms</h3>
+          <p class="subject_text">Clarify prerequisites, surface weak structures, and target deliberate problem-solving improvements.</p>
+          <a class="subject_link" href="roadmap.html">View Knowledge Map</a>
+        </article>
+
+        <article class="subject_card">
+          <p class="subject_tag">Software Foundations</p>
+          <h3 class="subject_title">Web Engineering Systems</h3>
+          <p class="subject_text">Track conceptual continuity across architecture, protocol fluency, and implementation discipline.</p>
+          <a class="subject_link" href="#">Open Subject Outline</a>
+        </article>
+
+        <article class="subject_card">
+          <p class="subject_tag">Mathematical Reasoning</p>
+          <h3 class="subject_title">Discrete Math for Computing</h3>
+          <p class="subject_text">Strengthen proof habits, combinatorics intuition, and graph-based analytical thinking.</p>
+          <a class="subject_link" href="#">Explore Modules</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="features" class="features_section">
+      <div class="features_strip container" aria-label="Feature highlights">
+        <article class="feature_item">
+          <h3>Diagnose with Precision</h3>
+          <p>Reveal exact conceptual breakpoints rather than relying on broad confidence estimates.</p>
+        </article>
+        <article class="feature_item">
+          <h3>Sequence with Intent</h3>
+          <p>Build revision paths that respect prerequisite order and reinforce long-term fluency.</p>
+        </article>
+        <article class="feature_item">
+          <h3>Progress with Clarity</h3>
+          <p>Turn weak areas into clear weekly directives aligned to sustained deep learning goals.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main_footer">
+    <div class="container">
+      <div class="footer_grid">
+        <div class="footer_brand_col">
+          <h2>Knowledge Gap Mapper</h2>
+          <p class="footer_desc">
+            Empowering students to master complex subjects through diagnostic mapping and intentional revision paths.
+          </p>
+        </div>
+        <div class="footer_col">
+          <h4>Platform</h4>
+          <ul class="footer_links">
+            <li><a href="#">Roadmaps</a></li>
+            <li><a href="#">Subjects</a></li>
+            <li><a href="#">Approach</a></li>
+            <li><a href="#">Workspace</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Resources</h4>
+          <ul class="footer_links">
+            <li><a href="#">Study Guides</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Help Center</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>Company</h4>
+          <ul class="footer_links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bottom">
+        <p>&copy; 2026 Knowledge Gap Mapper. All rights reserved.</p>
+        <div class="social_links">
+          <!-- Icons would go here -->
+        </div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

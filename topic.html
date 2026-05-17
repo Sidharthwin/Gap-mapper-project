@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topic Detail | Knowledge Gap Mapper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/topic.css">
+  <!-- Monaco Editor Loader -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.44.0/min/vs/loader.min.js"></script>
+</head>
+<body>
+  <div class="navbar_wrapper">
+    <header class="navbar container">
+      <a href="index.html" class="brand_mark">Knowledge Gap Mapper</a>
+
+      <button id="menuToggle" class="menu_toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span class="menu_line"></span>
+        <span class="menu_line"></span>
+        <span class="menu_line"></span>
+      </button>
+
+      <nav id="navLinks" class="nav_links">
+        <a href="index.html" class="nav_link">Home</a>
+        <a href="roadmap.html" class="nav_link">Roadmaps</a>
+        <a href="questions.html" class="nav_link">Practice</a>
+        <a href="#" class="nav_link">Subjects</a>
+        <button class="nav_cta">Dashboard</button>
+      </nav>
+    </header>
+  </div>
+
+  <main>
+    <!-- 1. Topic Header Section -->
+    <section class="topic_header_section container">
+      <h1 class="topic_title" id="topicTitle">Arrays</h1>
+      <div class="topic_goal_card">
+        <h3>Mastery Goal</h3>
+        <p id="topicGoal">Master traversal, manipulation, and optimization patterns for array-based problems.</p>
+      </div>
+      <p class="topic_description" id="topicDesc">
+        Arrays are the foundational data structure in computing. Understanding how to efficiently manage linear data is 
+        critical for 90% of technical interviews and forms the basis for more complex structures like Matrices and Strings.
+      </p>
+    </section>
+
+    <!-- 2. Roadmap Section -->
+    <section class="topic_roadmap_section container">
+      <div class="section_heading">
+        <p class="section_kicker">Learning Path</p>
+        <h2 class="section_title">Sequence of Mastery</h2>
+      </div>
+      <div class="roadmap_flow" id="roadmapFlow">
+        <!-- Subtopics will be injected here -->
+      </div>
+    </section>
+
+    <!-- 3. Subtopic Status Cards -->
+    <section class="subtopic_cards_section container">
+      <div class="subtopic_grid" id="subtopicGrid">
+        <!-- Subtopic cards will be injected here -->
+      </div>
+    </section>
+
+    <!-- 4. Practice CTA Section -->
+    <section class="practice_cta_section container">
+      <div class="topic_goal_card full_width">
+        <p class="section_kicker">Next Steps</p>
+        <h2 class="section_title" style="margin-bottom: 20px;">Master through Practice</h2>
+        <p style="margin-bottom: 32px;">Ready to apply what you've learned? Explore our curated library of challenges tailored to this topic.</p>
+        <a href="questions.html" class="nav_cta" style="display: inline-block; text-decoration: none; padding: 14px 40px; font-size: 1rem;">View Practice Challenges</a>
+      </div>
+    </section>
+
+    <!-- 5. Integrated Compiler Section -->
+    <section class="compiler_section">
+      <div class="container">
+        <div class="section_heading centered">
+          <p class="section_kicker">Execution</p>
+          <h2 class="section_title">Integrated Workspace</h2>
+        </div>
+        
+        <div class="compiler_wrapper">
+          <div class="compiler_controls">
+            <select id="languageSelector" class="lang_select">
+              <option value="javascript">JavaScript</option>
+              <option value="python">Python</option>
+              <option value="java">Java</option>
+              <option value="cpp">C++</option>
+            </select>
+            <div class="compiler_actions">
+              <button id="runBtn" class="btn_run">Run Code</button>
+              <button id="submitBtn" class="btn_submit">Submit</button>
+            </div>
+          </div>
+
+          <div id="editorContainer" class="editor_container"></div>
+
+          <!-- Featured Large Console -->
+          <div class="featured_console_panel">
+            <div class="console_header">
+              <p class="console_label">Output Console</p>
+              <div class="console_dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+              </div>
+            </div>
+            <div id="compilerOutput" class="compiler_console_output">
+              <p class="system_msg">> Ready for execution.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main_footer">
+    <div class="container">
+      <div class="footer_bottom">
+        <p>&copy; 2026 Knowledge Gap Mapper. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/topic.js"></script>
+</body>
+</html>
