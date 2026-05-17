@@ -53,7 +53,7 @@ Frontend:
 
 Libraries / Tools:
 
-* Tailwind CSS
+* Tailwind CSS (used it for the first page but removed it )
 
 Concepts & APIs:
 
@@ -119,6 +119,7 @@ Used:
 * find()
 * includes()
 * reduce()
+* forEach()
 
 Examples:
 
